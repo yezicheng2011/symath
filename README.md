@@ -7,7 +7,7 @@ SyMath is a computer-algebra system (CAS) workstation built for mathematical for
 
 This project was originally the online service “墨域 CAS” (Moyu CAS) at cas.aeroandroid.com. It is now open source under the **Apache License 2.0**.
 
-- Online: <https://cas.aeroandroid.com/>
+- Online: <https://symath.org/>
 - Desktop (universal macOS / Windows, runs offline): see [Releases](https://github.com/yezicheng2011/symath/releases)
 
 ## Product scope

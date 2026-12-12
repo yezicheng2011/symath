@@ -5,7 +5,7 @@
 
 SyMath is a computer-algebra system (CAS) workstation built for mathematical formula input. You enter typeset formulas (MathLive) in the browser. **SymPy 1.14 + mpmath**, running on a server or on the local machine, does exact symbolic computation and high-precision numerics, together with 2D/3D plotting, dynamic geometry, data sheets, and computation pipelines.
 
-This project was originally the online service “墨域 CAS” (Moyu CAS) at cas.aeroandroid.com. It is now open source under the **Apache License 2.0**.
+This project was originally the online service “墨域 CAS” (Moyu CAS) at symath.org. It is now open source under the **Apache License 2.0**.
 
 - Online: <https://symath.org/>
 - Desktop (universal macOS / Windows, runs offline): see [Releases](https://github.com/yezicheng2011/symath/releases)
